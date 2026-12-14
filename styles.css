@@ -934,3 +934,17 @@ body[data-view="higherlower"] .card.challenger.halo-hi, body[data-view="higherlo
 .info-box[hidden] { display: none; }
 .pick-card.revealed .duel-media { max-width: min(520px, 100%, 36vh); }
 @media (max-width: 719px) { .pick-card.revealed .duel-media { aspect-ratio: 1 / 1; max-width: 100%; width: 100%; max-height: 30vh; } }
+
+/* home cards carry only an icon and a name: centre them and make both big */
+.game-info strong { font-size: 1.7rem; }
+.game-emoji { font-size: 3rem; }
+@media (min-width: 720px) {
+  .game-list .game-link { flex-direction: row; align-items: center; justify-content: center; text-align: center; gap: clamp(12px, 1.2vw, 24px); padding: clamp(12px, 2vh, 30px) 14px; }
+  .game-list .game-emoji { font-size: clamp(3.2rem, min(10vh, 6vw), 6rem); }
+  .game-list .game-info { flex: 0 1 auto; }
+  .game-list .game-info strong { font-size: clamp(1.7rem, min(4.5vh, 2.6vw), 3rem); }
+}
+@media (min-width: 720px) and (min-height: 940px) {
+  .game-list .game-link { flex-direction: column; gap: 20px; }
+  .game-list .game-emoji { font-size: clamp(4rem, min(11vh, 8vw), 7rem); }
+}

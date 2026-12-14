@@ -110,7 +110,7 @@ export const MEASURE = {
     water: [(r) => r.id === "shower" || r.id === "coffee" || r.tag === "animal"],
     elec:  [(r) => r.id === "phone" || r.id === "led-hour" || r.id === "pedal-sec" || r.id === "pedal-hour"],
   },
-  disclaimer: "Rough estimates with large uncertainty — they depend on the model, hardware, data center and how you count. Treat them as orders of magnitude.",
+  disclaimer: "Rough estimates, not measurements.",
 };
 
 // ---- Game 3: Image Duel ----

@@ -95,7 +95,6 @@ function onKey(e) {
 function renderStart() {
   phase = "start"; cur = null;
   clear(R);
-  const rounds = Math.min(pool.real.length, pool.ai.length);
   const best = h("p", { class: "muted" });
   const updateBest = () => { best.textContent = `Your best: ${getBest(bestKey())} in a row`; };
   const note = h("p", { class: "info-box", id: "ra-info", hidden: true }, REALAI.aboutText);
@@ -106,15 +105,12 @@ function renderStart() {
   R.append(h("section", { class: "panel" },
     h("h2", null, `${emoji} ${title}`),
     infoBtn,
-    h("p", null, "Two pictures, one of them made by AI. Tap the one you think is ", h("strong", null, "AI-generated"),
-      `. No picture comes back in the same game: ${rounds} rounds if you survive that long.`),
     note,
     h("label", { class: "switch-row" },
       h("input", { type: "checkbox", checked: livesOn, onchange: (e) => { livesOn = e.target.checked; save("ht.cfg.realorai", { lives: livesOn }); updateBest(); } }),
       h("span", null, `Give me ${REALAI.lives} lives`)),
     best,
-    h("button", { class: "btn btn-primary btn-big", onclick: start }, "Start"),
-    h("p", { class: "hint" }, "Keys: ← left picture · → right picture · Enter continues")));
+    h("button", { class: "btn btn-primary btn-big", onclick: start }, "Start")));
   updateBest();
 }
 
@@ -177,8 +173,6 @@ function render() {
       cur.ai.tell ? h("p", { class: "one-liner" }, `🔎 ${cur.ai.tell}`) : null,
       h("button", { class: "btn btn-primary btn-big", id: "ra-next", onclick: next }, st.over || last ? "See results ▶" : "Next ▶"),
     ].filter(Boolean));
-  } else {
-    actions.append(h("p", { class: "hint" }, "Keys: ← left · → right"));
   }
 
   R.append(h("section", { class: "game realorai" },

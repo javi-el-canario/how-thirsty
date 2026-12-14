@@ -98,14 +98,12 @@ function renderSettings() {
       ? h("div", { class: "setting" },
           h("label", { class: "switch-row" },
             h("input", { type: "checkbox", checked: s.powerGen, onchange: (e) => setSettings({ powerGen: e.target.checked }) }),
-            h("span", null, "Include water from generating electricity")),
-          h("p", { class: "hint" }, `Multiplies every water number by ${POWER_GEN_WATER_MULT} (power plants use water too).`))
+            h("span", null, "Include water from generating electricity")))
       : null,
     h("div", { class: "setting" }, h("h3", null, "Appearance"),
       segmented("Appearance", MODE_OPTIONS, s.mode, (v) => setSettings({ mode: v }))),
     h("div", { class: "setting" }, h("h3", null, "Units"),
-      segmented("Units", [{ value: "metric", label: "Metric" }, { value: "us", label: "US" }], s.units, (v) => setSettings({ units: v })),
-      h("p", { class: "hint" }, s.resource === "water" ? "Water: ml / L / m³ or fl oz / gallons." : "Electricity uses Wh / kWh / MWh in both systems.")),
+      segmented("Units", [{ value: "metric", label: "Metric" }, { value: "us", label: "US" }], s.units, (v) => setSettings({ units: v }))),
     h("div", { class: "setting" },
       h("label", { class: "switch-row" },
         h("input", { type: "checkbox", checked: s.sound, onchange: (e) => { setSettings({ sound: e.target.checked }); blip("ok", e.target.checked); } }),
@@ -157,7 +155,7 @@ function renderHome() {
       const best = ({ guessit: "ht.best.guessit", sortit: "ht.best.sortit" })[g.id] ? getBest(({ guessit: "ht.best.guessit", sortit: "ht.best.sortit" })[g.id]) : 0;
       return h("li", null, h("a", { class: "game-link", href: `#/${g.id}` },
         h("span", { class: "game-emoji", "aria-hidden": "true" }, g.emoji),
-        h("span", { class: "game-info" }, h("strong", null, g.title), h("small", null, g.blurb)),
+        h("span", { class: "game-info" }, h("strong", null, g.title)),
         best ? h("span", { class: "game-best", "aria-label": `Best ${best}` }, `🏆 ${best}`) : null));
     })),
     h("p", { class: "footer-links" }, h("button", { class: "link", type: "button", onclick: () => openDialog(aboutDlg) }, "About these numbers")));

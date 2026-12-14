@@ -243,13 +243,11 @@ function renderStart() {
         type: "radio", name: "hl-mode", value: m.id, checked: cfg.mode === m.id,
         onchange: () => { cfg.mode = m.id; save("ht.cfg.higherlower", cfg); updateBest(); },
       }),
-      h("span", null, h("strong", null, m.label), h("small", null, m.blurb)))));
+      h("span", null, h("strong", null, m.label)))));
   const best = h("p", { class: "muted", id: "hl-best" });
   const updateBest = () => { best.textContent = `Your best in this mode: ${getBest(bestKey())}`; };
   R.append(h("section", { class: "panel" },
     h("h2", null, `${emoji} ${title}`),
-    h("p", null, "Two prompts. The left one shows its cost. Does the right one use ",
-      h("strong", null, "more"), " or ", h("strong", null, "less"), "? One wrong answer and it's over."),
     modeList,
     h("label", { class: "switch-row" },
       h("input", {
@@ -258,8 +256,7 @@ function renderStart() {
       }),
       h("span", null, `Give me ${HL.lives} lives`)),
     best,
-    h("button", { class: "btn btn-primary btn-big", onclick: startGame }, "Start"),
-    h("p", { class: "hint" }, "Keys: ↑ higher · ↓ lower · Enter continues")));
+    h("button", { class: "btn btn-primary btn-big", onclick: startGame }, "Start")));
   updateBest();
 }
 

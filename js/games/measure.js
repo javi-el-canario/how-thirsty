@@ -134,8 +134,7 @@ function render() {
         h("select", { onchange: (e) => { type = e.target.value; } },
           MEASURE.types.map((t) => h("option", { value: t.id, selected: t.id === type }, t.label)))),
       quickToggles(),
-      h("button", { class: "btn btn-primary btn-big", onclick: measure }, "Measure"),
-      h("p", { class: "hint" }, "Tip: Ctrl+Enter also measures.")),
+      h("button", { class: "btn btn-primary btn-big", onclick: measure }, "Measure")),
     result ? resultCard() : null,
     h("p", { class: "disclaimer" }, MEASURE.disclaimer)));
 }

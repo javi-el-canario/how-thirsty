@@ -145,7 +145,7 @@ function render() {
     h("div", { class: "slider-box" },
       out,
       slider,
-      h("div", { class: "slider-ends" }, h("span", null, formatValue(GUESS.min, s)), h("span", null, "log scale"), h("span", null, formatValue(GUESS.max, s))),
+      h("div", { class: "slider-ends" }, h("span", null, formatValue(GUESS.min, s)), h("span", null, formatValue(GUESS.max, s))),
       answered ? h("div", { class: "marker-note" }, `Your guess: ${formatValue(guess, s)}`) : null),
     resultBlock));
 

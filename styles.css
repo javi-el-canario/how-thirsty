@@ -923,3 +923,14 @@ dialog h2 { position: static; transform: none; padding: 0; background: none; col
 body[data-view="higherlower"] .card.challenger { background: #6d3fc8; color: #ffffff; box-shadow: 0 8px 0 #44228a; }
 :root[data-mode="dark"] body[data-view="higherlower"] .card.challenger { background: #c4b5fd; color: #1c1040; box-shadow: 0 8px 0 #8b78d6; }
 body[data-view="higherlower"] .card.challenger.halo-hi, body[data-view="higherlower"] .card.challenger.halo-lo { box-shadow: 0 8px 0 #44228a; }
+
+/* Real or AI?: the (i) button on the start screen */
+.info-btn { position: absolute; top: 14px; right: 16px; width: 40px; height: 40px; border-radius: 50%; border: 0; cursor: pointer;
+  background: var(--c4); color: var(--on-c4); font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 700; font-size: 1.35rem;
+  box-shadow: 0 4px 0 color-mix(in srgb, var(--c4) 55%, #000); transition: transform .1s; }
+.info-btn:hover { transform: translateY(-2px); }
+.info-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 color-mix(in srgb, var(--c4) 55%, #000); }
+.info-box { background: var(--accent-soft); border-radius: var(--radius-md); padding: 14px 18px; font-weight: 600; line-height: 1.5; max-width: 62ch; }
+.info-box[hidden] { display: none; }
+.pick-card.revealed .duel-media { max-width: min(520px, 100%, 36vh); }
+@media (max-width: 719px) { .pick-card.revealed .duel-media { aspect-ratio: 1 / 1; max-width: 100%; width: 100%; max-height: 30vh; } }

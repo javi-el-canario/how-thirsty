@@ -422,6 +422,286 @@
       "subject": "a stone-paved path through a green forest",
       "prompt": "A phone photo of a narrow path paved with irregular flat stones going up through a dense green forest, sunlight filtering through the leaves, a small drainage channel along the right edge. Summer day, slightly wide-angle, natural colors, no people. Square format.",
       "batch": "first batch (older prompts)"
+    },
+    "061": {
+      "subject": "two friends walking away along a seaside boardwalk in the evening, seen from behind",
+      "prompt": "A casual smartphone photo of two friends walking away along a seaside boardwalk in the evening, seen from behind. Unedited, flat daylight, slightly soft and a little noisy, small JPEG artifacts, everything in focus, no filters, plain ordinary framing. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "062": {
+      "subject": "a man cycling away from the camera along a quiet country road",
+      "prompt": "A casual smartphone photo of a man cycling away from the camera along a quiet country road. Unedited, flat daylight, slightly soft and a little noisy, small JPEG artifacts, everything in focus, no filters, plain ordinary framing. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "063": {
+      "subject": "a few people queuing at a bus stop on a grey morning, seen from behind",
+      "prompt": "A photo from an old 2000s compact digital camera of a few people queuing at a bus stop on a grey morning, seen from behind. Low resolution, slightly washed-out colours, soft detail, mild purple fringing, flat light, plain framing. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C3"
+    },
+    "064": {
+      "subject": "a person in a yellow raincoat walking through a puddle on a wet pavement, seen from behind",
+      "prompt": "A casual smartphone photo of a person in a yellow raincoat walking through a puddle on a wet pavement, seen from behind. Unedited, flat daylight, slightly soft and a little noisy, small JPEG artifacts, everything in focus, no filters, plain ordinary framing. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "065": {
+      "subject": "a group of friends sitting on a hillside looking at the view, seen from behind",
+      "prompt": "A smartphone photo with strong automatic HDR processing of a group of friends sitting on a hillside looking at the view, seen from behind. Slightly over-sharpened, boosted shadows, a bit oversaturated colours, plain framing, no filters. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C7"
+    },
+    "066": {
+      "subject": "a fisherman standing in a river at dawn, seen from behind, partly hidden by mist",
+      "prompt": "A telephoto photograph of a fisherman standing in a river at dawn, seen from behind, partly hidden by mist. Compressed distance, subject sharp, background smoothly blurred, natural light. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P9"
+    },
+    "067": {
+      "subject": "a busy outdoor market seen from a distance, with many small people and colourful stalls",
+      "prompt": "A smartphone photo taken with digital zoom of a busy outdoor market seen from a distance, with many small people and colourful stalls. Grainy, soft and smeared detail, flat light, plain framing, no filters. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C8"
+    },
+    "068": {
+      "subject": "a muddy amateur football pitch seen from the stands, with small far-away players",
+      "prompt": "A smartphone photo taken with digital zoom of a muddy amateur football pitch seen from the stands, with small far-away players. Grainy, soft and smeared detail, flat light, plain framing, no filters. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C8"
+    },
+    "069": {
+      "subject": "a bolt of lightning over a dark field under a stormy sky",
+      "prompt": "A long-exposure photograph on a tripod of a bolt of lightning over a dark field under a stormy sky. Light trails and smooth motion, sharp static details, deep blue-hour sky. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P3"
+    },
+    "070": {
+      "subject": "a rainbow over a wet street after a rain shower",
+      "prompt": "A casual smartphone photo of a rainbow over a wet street after a rain shower. Unedited, flat daylight, slightly soft and a little noisy, small JPEG artifacts, everything in focus, no filters, plain ordinary framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "071": {
+      "subject": "a bonfire on a beach at night with the silhouettes of a few people sitting around it, seen from behind",
+      "prompt": "A handheld smartphone night photo of a bonfire on a beach at night with the silhouettes of a few people sitting around it, seen from behind. Noisy shadows, blown-out lights, soft detail, automatic exposure, slightly shaky, plain framing. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C4"
+    },
+    "072": {
+      "subject": "a single tent in a mountain meadow at sunrise",
+      "prompt": "A landscape photograph at golden hour of a single tent in a mountain meadow at sunrise. Warm low sun, rich colours, careful composition, sharp from foreground to background. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P2"
+    },
+    "073": {
+      "subject": "a bookshelf crowded with books and small objects",
+      "prompt": "A smartphone photo, taken with the built-in flash, of a bookshelf crowded with books and small objects. Harsh flat flash light, slightly overexposed centre, dark corners, a little noise, plain framing, not styled, not artistic. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C2"
+    },
+    "074": {
+      "subject": "an unmade bed with a crumpled duvet and a pillow in morning light",
+      "prompt": "A casual smartphone photo of an unmade bed with a crumpled duvet and a pillow in morning light. Unedited, flat daylight, slightly soft and a little noisy, small JPEG artifacts, everything in focus, no filters, plain ordinary framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "075": {
+      "subject": "a city street at night with car light trails",
+      "prompt": "A long-exposure photograph on a tripod of a city street at night with car light trails. Light trails and smooth motion, sharp static details, deep blue-hour sky. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P3"
+    },
+    "076": {
+      "subject": "a playground with an empty swing set on a cold morning",
+      "prompt": "A photo from an old 2000s compact digital camera of a playground with an empty swing set on a cold morning. Low resolution, slightly washed-out colours, soft detail, mild purple fringing, flat light, plain framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C3"
+    },
+    "077": {
+      "subject": "an old fishing boat on a river with peeling paint",
+      "prompt": "A faded 1990s colour film photograph of an old fishing boat on a river with peeling paint. Warm tones, soft grain, slightly low contrast, a little soft focus. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P7"
+    },
+    "078": {
+      "subject": "a lit ferris wheel at a fairground at night",
+      "prompt": "A handheld smartphone night photo of a lit ferris wheel at a fairground at night. Noisy shadows, blown-out lights, soft detail, automatic exposure, slightly shaky, plain framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C4"
+    },
+    "079": {
+      "subject": "a bakery counter with trays of bread and pastries",
+      "prompt": "A smartphone photo, taken with the built-in flash, of a bakery counter with trays of bread and pastries. Harsh flat flash light, slightly overexposed centre, dark corners, a little noise, plain framing, not styled, not artistic. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C2"
+    },
+    "080": {
+      "subject": "a ginger cat asleep on a windowsill with potted plants",
+      "prompt": "A professional DSLR photograph of a ginger cat asleep on a windowsill with potted plants. 50mm lens, shallow depth of field, soft natural light, careful composition, sharp subject. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P1"
+    },
+    "081": {
+      "subject": "a table covered with empty cups, pizza boxes and crumpled napkins after a party",
+      "prompt": "A photo from a disposable film camera, taken with its built-in flash, of a table covered with empty cups, pizza boxes and crumpled napkins after a party. Harsh direct flash, visible grain, slightly blurry, strong vignette, faded colours, plain framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C9"
+    },
+    "082": {
+      "subject": "a rocky mountain stream with fast white water",
+      "prompt": "A wide-angle action-camera photo of a rocky mountain stream with fast white water. Fisheye distortion at the edges, very sharp, strong contrast, slightly oversaturated colours. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C10"
+    },
+    "083": {
+      "subject": "a person sitting alone on a bench reading a book in an autumn park, seen from behind",
+      "prompt": "A casual smartphone photo of a person sitting alone on a bench reading a book in an autumn park, seen from behind. Unedited, flat daylight, slightly soft and a little noisy, small JPEG artifacts, everything in focus, no filters, plain ordinary framing. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "084": {
+      "subject": "a small coastal town with a harbour, boats and red roofs",
+      "prompt": "A tilt-shift photograph looking down from a high viewpoint at a small coastal town with a harbour, boats and red roofs. Strong selective blur at the top and bottom of the frame, saturated colours, a miniature-model look. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P13"
+    },
+    "085": {
+      "subject": "a fridge door covered with magnets, notes and a few children's drawings",
+      "prompt": "A smartphone photo, taken with the built-in flash, of a fridge door covered with magnets, notes and a few children's drawings. Harsh flat flash light, slightly overexposed centre, dark corners, a little noise, plain framing, not styled, not artistic. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C2"
+    },
+    "086": {
+      "subject": "a rainy street at night with the glow of shop signs reflected on the wet road",
+      "prompt": "A handheld smartphone night photo of a rainy street at night with the glow of shop signs reflected on the wet road. Noisy shadows, blown-out lights, soft detail, automatic exposure, slightly shaky, plain framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C4"
+    },
+    "087": {
+      "subject": "two people walking their dogs along a wide beach, small and far away, seen from behind",
+      "prompt": "A casual smartphone photo of two people walking their dogs along a wide beach, small and far away, seen from behind. Unedited, flat daylight, slightly soft and a little noisy, small JPEG artifacts, everything in focus, no filters, plain ordinary framing. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "088": {
+      "subject": "a stack of firewood against a wooden cabin wall, with snow on top",
+      "prompt": "A black-and-white 35mm film photograph of a stack of firewood against a wooden cabin wall, with snow on top. Visible grain, strong contrast, documentary style, careful composition. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P6"
+    },
+    "089": {
+      "subject": "a small island with a white beach and turquoise water",
+      "prompt": "An aerial drone photograph, looking down from about 100 metres, of a small island with a white beach and turquoise water. Crisp detail, natural colours, clean composition. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P4"
+    },
+    "111": {
+      "subject": "a woman pushing a pram along a park path in the afternoon, seen from behind",
+      "prompt": "A casual smartphone photo of a woman pushing a pram along a park path in the afternoon, seen from behind. Unedited, flat daylight, slightly soft and a little noisy, small JPEG artifacts, everything in focus, no filters, plain ordinary framing. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "112": {
+      "subject": "a rooftop terrace with potted plants, string lights and a small table, at sunset",
+      "prompt": "A smartphone photo with strong automatic HDR processing of a rooftop terrace with potted plants, string lights and a small table, at sunset. Slightly over-sharpened, boosted shadows, a bit oversaturated colours, plain framing, no filters. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C7"
+    },
+    "113": {
+      "subject": "an open fridge with shelves of leftovers, vegetables and jars",
+      "prompt": "A smartphone photo, taken with the built-in flash, of an open fridge with shelves of leftovers, vegetables and jars. Harsh flat flash light, slightly overexposed centre, dark corners, a little noise, plain framing, not styled, not artistic. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C2"
+    },
+    "114": {
+      "subject": "an empty school hallway with rows of lockers",
+      "prompt": "A photo from an old 2000s compact digital camera of an empty school hallway with rows of lockers. Low resolution, slightly washed-out colours, soft detail, mild purple fringing, flat light, plain framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C3"
+    },
+    "115": {
+      "subject": "an illuminated shop window with mannequins at night, no readable text",
+      "prompt": "A handheld smartphone night photo of an illuminated shop window with mannequins at night, no readable text. Noisy shadows, blown-out lights, soft detail, automatic exposure, slightly shaky, plain framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C4"
+    },
+    "116": {
+      "subject": "a cup of coffee and a croissant on a cafe table by a window",
+      "prompt": "A professional DSLR photograph of a cup of coffee and a croissant on a cafe table by a window. 50mm lens, shallow depth of field, soft natural light, careful composition, sharp subject. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P1"
+    },
+    "117": {
+      "subject": "a field of sunflowers",
+      "prompt": "A landscape photograph at golden hour of a field of sunflowers. Warm low sun, rich colours, careful composition, sharp from foreground to background. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P2"
+    },
+    "118": {
+      "subject": "waves breaking over dark rocks on the coast at dusk",
+      "prompt": "A long-exposure photograph on a tripod of waves breaking over dark rocks on the coast at dusk. Silky smooth water, sharp rocks, soft blue-hour light. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P3"
+    },
+    "119": {
+      "subject": "a winding mountain road with hairpin bends",
+      "prompt": "An aerial drone photograph, looking down from about 100 metres, of a winding mountain road with hairpin bends. Crisp detail, natural colours, clean composition. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P4"
+    },
+    "120": {
+      "subject": "dew drops on a spider web",
+      "prompt": "A macro photograph of dew drops on a spider web. Very shallow depth of field, creamy blurred background, sharp fine detail on the subject, soft natural light. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P5"
+    },
+    "121": {
+      "subject": "a workshop bench with hand tools and a vice",
+      "prompt": "A black-and-white 35mm film photograph of a workshop bench with hand tools and a vice. Visible grain, strong contrast, documentary style, careful composition. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P6"
+    },
+    "122": {
+      "subject": "a picnic blanket with food and drinks in a meadow",
+      "prompt": "A faded 1990s colour film photograph of a picnic blanket with food and drinks in a meadow. Warm tones, soft grain, slightly low contrast, a little soft focus. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P7"
+    },
+    "123": {
+      "subject": "a modern museum atrium with a spiral staircase",
+      "prompt": "An architectural photograph of a modern museum atrium with a spiral staircase. Wide-angle lens, straight vertical lines, clean light, careful composition. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P8"
+    },
+    "124": {
+      "subject": "a deer standing in a misty forest clearing",
+      "prompt": "A telephoto photograph of a deer standing in a misty forest clearing. Compressed distance, subject sharp, background smoothly blurred, natural light. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P9"
+    },
+    "125": {
+      "subject": "a distant crowd at an open-air music festival at night, lit by stage lights, seen from behind",
+      "prompt": "A handheld smartphone night photo of a distant crowd at an open-air music festival at night, lit by stage lights, seen from behind. Noisy shadows, blown-out lights, soft detail, automatic exposure, slightly shaky, plain framing. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C4"
+    },
+    "126": {
+      "subject": "a mountain peak with a few tiny hikers on the ridge",
+      "prompt": "A smartphone photo taken with digital zoom of a mountain peak with a few tiny hikers on the ridge. Grainy, soft and smeared detail, flat light, plain framing, no filters. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C8"
+    },
+    "127": {
+      "subject": "a birthday cake with lit candles on a table at a party",
+      "prompt": "A photo from a disposable film camera, taken with its built-in flash, of a birthday cake with lit candles on a table at a party. Harsh direct flash, visible grain, slightly blurry, strong vignette, faded colours, plain framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C9"
+    },
+    "128": {
+      "subject": "a snowy slope with ski tracks, seen from the top",
+      "prompt": "A wide-angle action-camera photo of a snowy slope with ski tracks, seen from the top. Fisheye distortion at the edges, very sharp, strong contrast, slightly oversaturated colours. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C10"
+    },
+    "129": {
+      "subject": "a front porch at night with a parcel on the doormat",
+      "prompt": "A frame from a cheap security camera showing a front porch at night with a parcel on the doormat. Low resolution, wide-lens distortion, heavy video compression, slightly desaturated colours, no timestamp or text overlay. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C5"
+    },
+    "130": {
+      "subject": "an old wooden door with peeling paint set in a stone wall",
+      "prompt": "A casual smartphone photo of an old wooden door with peeling paint set in a stone wall. Unedited, flat daylight, slightly soft and a little noisy, small JPEG artifacts, everything in focus, no filters, plain ordinary framing. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "131": {
+      "subject": "a street market stall with crates of oranges and lemons",
+      "prompt": "A smartphone photo taken in strong midday sun of a street market stall with crates of oranges and lemons. Slightly overexposed highlights, hard shadows, a bit oversaturated colours, a little noise, plain ordinary framing, no filters. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C1"
+    },
+    "132": {
+      "subject": "a wet city street with parked cars and neon signs after rain, no readable text",
+      "prompt": "A professional photograph on a tripod of a wet city street with parked cars and neon signs after rain, no readable text. Blue-hour light, glossy reflections on the asphalt, sharp detail, careful composition, natural colours. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P3"
+    },
+    "133": {
+      "subject": "a cluttered kitchen counter with dirty dishes and a kettle",
+      "prompt": "A casual smartphone photo of a cluttered kitchen counter with dirty dishes, a kettle and a bread bin. Unedited, warm indoor lamp light, slightly soft and a little noisy, small JPEG artifacts, plain ordinary framing, no filters. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C2"
+    },
+    "134": {
+      "subject": "two people walking dogs along a beach, seen from far away",
+      "prompt": "A smartphone photo taken with digital zoom of two people walking dogs along a wide empty beach on a cloudy morning. Grainy, soft detail, flat grey light, plain framing, no filters. Any people are only seen from behind or far away, faces not visible. No hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C8"
+    },
+    "135": {
+      "subject": "a freight train crossing a steel bridge over a river",
+      "prompt": "A telephoto photograph of a freight train crossing a steel bridge over a wide river on a clear afternoon. Compressed perspective, sharp subject, rich natural colours, careful composition. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P9"
+    },
+    "136": {
+      "subject": "a bowl of ramen on a wooden counter",
+      "prompt": "A smartphone photo of a bowl of ramen with an egg and spring onions on a wooden restaurant counter. Dim warm light, automatic exposure, slightly yellow white balance, a little noise, plain framing, not styled. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "C4"
+    },
+    "137": {
+      "subject": "a lighthouse on a cliff at sunrise",
+      "prompt": "A professional landscape photograph of a white lighthouse on a grassy cliff at sunrise. Warm low light, soft clouds, sharp from foreground to background, careful composition, natural colours. No people, and no hands, feet, shadows or reflections of the photographer; no part of the camera or phone is visible. Fill the whole frame, no borders. Square format.",
+      "style": "P2"
     }
   }
 }

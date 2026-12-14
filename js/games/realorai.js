@@ -1,9 +1,9 @@
 // Game 6 - Real or AI?  Every round: one random real picture vs one random AI picture.
 // A picture never comes back in the same game. Data: realorai.json { real: [...], ai: [...] }.
 import { REALAI } from "../../data-extra.js";
-import { createPhraseGen, whToValue, formatValue, dropsText, isWater, shuffle } from "../engine.js";
+import { isWater, shuffle } from "../engine.js";
 import { getBest, saveBest, load, save } from "../storage.js";
-import { h, clear, statusBar, resultBanner, shareText, shareUrl, phraseBox } from "../ui.js";
+import { h, clear, statusBar, resultBanner, shareText, shareUrl } from "../ui.js";
 
 export const id = "realorai";
 export const title = "Real or AI?";
@@ -35,16 +35,16 @@ export function drawRound(st, rng = Math.random) {
 }
 
 // ------------------------------------------------------------------ view
-let R = null, C = null, off = null, keyHandler = null, gen = null;
+let R = null, C = null, off = null, keyHandler = null;
 let pool = null, st = null, cur = null, phase = "load";
 let livesOn = false;
-let picked = null, ok = false, newBest = false, revealPhrase = null, anim = false;
+let picked = null, ok = false, newBest = false, anim = false;
 
 const bestKey = () => `ht.best.realorai${livesOn ? "-lives" : ""}`;
 const demo = () => { try { return /[?&]demo(=|&|$)/.test(location.search); } catch (e) { return false; } };
 
 export function mount(root, ctx) {
-  R = root; C = ctx; gen = createPhraseGen(undefined, { unit: "photo" });
+  R = root; C = ctx;
   const saved = load("ht.cfg.realorai", null);
   if (saved) livesOn = !!saved.lives;
   off = ctx.subscribe(() => { if (R && phase !== "load" && phase !== "start" && cur) render(); });
@@ -70,7 +70,7 @@ export function mount(root, ctx) {
 export function unmount() {
   if (off) off();
   if (keyHandler) document.removeEventListener("keydown", keyHandler);
-  R = C = off = keyHandler = gen = cur = st = null;
+  R = C = off = keyHandler = cur = st = null;
 }
 
 function renderMessage(msg, detail) {
@@ -98,10 +98,17 @@ function renderStart() {
   const rounds = Math.min(pool.real.length, pool.ai.length);
   const best = h("p", { class: "muted" });
   const updateBest = () => { best.textContent = `Your best: ${getBest(bestKey())} in a row`; };
+  const note = h("p", { class: "info-box", id: "ra-info", hidden: true }, REALAI.aboutText);
+  const infoBtn = h("button", {
+    type: "button", class: "info-btn", "aria-label": "About these pictures", "aria-expanded": "false", "aria-controls": "ra-info",
+    onclick: () => { const open = note.hidden; note.hidden = !open; infoBtn.setAttribute("aria-expanded", String(open)); },
+  }, "i");
   R.append(h("section", { class: "panel" },
     h("h2", null, `${emoji} ${title}`),
+    infoBtn,
     h("p", null, "Two pictures, one of them made by AI. Tap the one you think is ", h("strong", null, "AI-generated"),
       `. No picture comes back in the same game: ${rounds} rounds if you survive that long.`),
+    note,
     h("label", { class: "switch-row" },
       h("input", { type: "checkbox", checked: livesOn, onchange: (e) => { livesOn = e.target.checked; save("ht.cfg.realorai", { lives: livesOn }); updateBest(); } }),
       h("span", null, `Give me ${REALAI.lives} lives`)),
@@ -112,7 +119,6 @@ function renderStart() {
 }
 
 function start() {
-  gen.reset();
   st = newRun(pool.real, pool.ai, livesOn);
   newBest = false;
   nextRound();
@@ -121,7 +127,7 @@ function start() {
 function nextRound() {
   cur = drawRound(st);
   if (!cur) return renderOver(true);
-  phase = "ask"; picked = null; revealPhrase = null; anim = true;
+  phase = "ask"; picked = null; anim = true;
   render();
 }
 
@@ -132,8 +138,6 @@ function pick(side) {
   if (ok) { st.score++; C.sound("ok"); }
   else { C.sound("bad"); if (st.livesOn) st.lives--; if (!st.livesOn || st.lives <= 0) st.over = true; }
   if (saveBest(bestKey(), st.score)) newBest = st.score > 0;
-  const v = whToValue(cur.ai.wh || 0, C.s);
-  revealPhrase = v > 0 ? gen.phrase(v, C.s) : null;
   phase = "revealed";
   C.announce(`${ok ? "Correct." : "Wrong."} The ${cur.aiSide} picture was the AI one.${cur.ai.tell ? " " + cur.ai.tell : ""}`);
   render();
@@ -146,17 +150,11 @@ function next() {
 }
 
 // ---- play
-function credit(real) {
-  const bits = [real.credit, real.source].filter((x, i, a) => x && a.indexOf(x) === i).join(" · ");
-  return bits ? `Real picture: ${bits}${real.license ? ` (${real.license})` : ""}` : "Real picture";
-}
-
 function render() {
   if (!cur) return;
   clear(R);
   const s = C.s;
   const revealed = phase === "revealed";
-  const aiValue = whToValue(cur.ai.wh || 0, s);
 
   const card = (side) => {
     const isAi = cur.aiSide === side;
@@ -168,11 +166,7 @@ function render() {
     },
       h("img", { class: "duel-media", src: src.file, alt: `${side === "left" ? "Left" : "Right"} picture`, loading: "eager", decoding: "async" }),
       revealed ? h("span", { class: `badge-real-ai ${isAi ? "is-ai" : "is-real"}` }, isAi ? "🤖 AI" : "📷 Real") : null,
-      revealed
-        ? h("span", { class: "pick-caption" }, isAi
-          ? `Made with ${src.tool || "AI"}${src.tries ? ` · ${src.tries} ${src.tries === 1 ? "try" : "tries"}` : ""} · ≈ ${formatValue(aiValue, s)}${isWater(s) && aiValue <= 100 ? ` (${dropsText(aiValue)})` : ""}`
-          : credit(src))
-        : null);
+      null);
   };
 
   const actions = h("div", { class: "actions" });
@@ -181,7 +175,6 @@ function render() {
     actions.append(...[
       resultBanner(ok, ok ? "Correct!" : (st.over ? "Wrong — game over." : `Not quite — ${st.lives} ${st.lives === 1 ? "life" : "lives"} left.`)),
       cur.ai.tell ? h("p", { class: "one-liner" }, `🔎 ${cur.ai.tell}`) : null,
-      phraseBox(revealPhrase),
       h("button", { class: "btn btn-primary btn-big", id: "ra-next", onclick: next }, st.over || last ? "See results ▶" : "Next ▶"),
     ].filter(Boolean));
   } else {

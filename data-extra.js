@@ -149,4 +149,6 @@ export const REALAI = {
   lives: 3,
   maxSameSide: 3,          // the AI picture is never on the same side more than this many times in a row
   gaugeMax: 20,
+  // text of the (i) button on the start screen
+  aboutText: "Most of the AI pictures were made with ChatGPT and a few with Gemini. The real pictures are the author's own photos.",
 };

@@ -143,7 +143,7 @@ Image Duel (`js/games/imageduel.js`, `images.json`, `tools/image-plan.*`) is sti
 
 ## Game 6: Real or AI?
 
-Every round shows one random **real** picture against one random **AI** picture (tap the AI one). A picture never comes back in the same game, so a game lasts as many rounds as the smaller of the two pools; one wrong answer ends it (or you use 3 lives). After each answer it shows which was which, the credit of the real picture and the estimated energy/water of the AI one.
+Every round shows one random **real** picture against one random **AI** picture (tap the AI one). A picture never comes back in the same game, so a game lasts as many rounds as the smaller of the two pools; one wrong answer ends it (or you use 3 lives). After each answer it shows which was which (and the "tell" of the AI picture if you wrote one). The (i) button on the start screen says how the pictures were made (`REALAI.aboutText` in `data-extra.js`).
 
 - **Pictures:** real photos in `images/real/NNN.webp`, AI pictures in `images/ai/NNN.webp`. They are *not* paired.
 - **Preparing:** `python tools/prepare-images.py <folder> --kind real` (or `--kind ai`) makes 1000 px square WebP files with no GPS/EXIF and numbers them after the last existing one. Needs `pip install pillow` (and `pillow-heif` for HEIC). For AI pictures it also trims 6% from the edges to remove the Gemini sparkle.
